@@ -1,0 +1,4 @@
+FRAME 13529 F05c took 289.6s total 289.6s
+FRAME 13530 F05c took 289.4s total 579.0s
+FRAME 13531 F05c took 303.3s total 882.3s
+FRAME 13531 F05c took 289.4s total 1171.7s
