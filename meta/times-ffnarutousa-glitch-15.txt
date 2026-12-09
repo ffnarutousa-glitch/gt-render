@@ -1,0 +1,4 @@
+FRAME 13569 F05c took 224.3s total 224.3s
+FRAME 13571 F05c took 226.9s total 451.2s
+FRAME 13573 F05c took 236.7s total 687.9s
+FRAME 13573 F05c took 236.8s total 924.6s
